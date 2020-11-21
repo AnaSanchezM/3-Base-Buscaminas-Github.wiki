@@ -5,6 +5,7 @@
 **Curso:** 2020-2021
 
 
+![](https://github.com/AnaSanchezM/3-Base-Buscaminas-Github/blob/master/Imagenes/buscaminas.PNG)
 
 
 
